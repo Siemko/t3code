@@ -450,6 +450,12 @@ const SETTINGS_SEARCH_ITEMS = [
     searchTerms: [msg("latex tex katex equations formulas markdown")],
   },
   {
+    id: "minimap-system-audio",
+    title: msg("Sync minimap to system audio"),
+    to: "/settings/appearance",
+    desktopOnly: true,
+  },
+  {
     id: "panel-animations",
     title: msg("Panel animations"),
     to: "/settings/appearance",
@@ -830,6 +836,15 @@ const SETTINGS_SEARCH_ITEMS = [
     to: "/settings/providers",
     scope: "environment-defaults",
     searchTerms: [msg("claude context compaction idle cache tokens usage summary resume")],
+  },
+  {
+    id: "share-agents-skills",
+    title: msg("Share ~/.agents/skills"),
+    to: "/settings/providers",
+    scope: "environment-defaults",
+    searchTerms: [
+      msg("skills agent skills folder symlink claude antigravity codex opencode shared global"),
+    ],
   },
   {
     id: "auto-settle-merged-threads",
